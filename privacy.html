@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Clipero Studio</title>
+  <style>
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; max-width:780px; margin:48px auto; padding:0 22px; line-height:1.7; color:#18181b; background:#faf9f6; }
+    h1 { font-size:30px; margin-bottom:6px; }
+    h2 { font-size:19px; margin-top:28px; }
+    .meta { color:#52525b; font-size:14px; margin-bottom:24px; }
+    code { background:#ecebe6; padding:2px 6px; border-radius:4px; font-size:13px; }
+    hr { border:0; border-top:1px solid #e4e4e7; margin:38px 0; }
+    a { color:#166534; }
+  </style>
+</head>
+<body>
+  <p><a href="./index.html">&larr; Back to Clipero Studio</a></p>
+  <h1>Privacy Policy — Clipero Studio</h1>
+  <div class="meta">Effective Date: December 6, 2026</div>
+
+  <p>Clipero Studio ("the Application") is a local desktop video editing and publishing utility built for individual creators to prepare and upload videos directly to their own authorized TikTok accounts via TikTok Login Kit and TikTok Content Posting API.</p>
+
+  <h2>1. Information We Access</h2>
+  <p>When you voluntarily connect your TikTok account using TikTok OAuth 2.0 (PKCE), the Application accesses only the scopes explicitly granted by you:</p>
+  <ul>
+    <li><code>user.info.basic</code>: Basic profile display information (creator nickname/open_id) to confirm which TikTok account is connected before publishing.</li>
+    <li><code>video.upload</code> and <code>video.publish</code>: Permissions to query creator posting capabilities (<code>creator_info/query</code>) and upload or publish videos that you explicitly approve and configure inside the Application.</li>
+  </ul>
+
+  <h2>2. Local-Only Data Storage</h2>
+  <p>Clipero Studio runs locally on your own computer. OAuth tokens, video files, captions, and publishing preferences are stored strictly on your local disk (e.g., <code>tiktok_tokens.json</code> and <code>datos/clipero.db</code>). Clipero Studio does not operate a remote database, does not collect analytics on external servers, and never sells, rents, or transfers user data to third parties.</p>
+
+  <h2>3. How Data Is Used</h2>
+  <p>Access tokens and creator metadata are used solely to authenticate requests to official TikTok API endpoints initiated by you from the local desktop interface.</p>
+
+  <h2>4. Data Retention &amp; Revocation</h2>
+  <p>You may revoke access at any time directly from your TikTok account settings (<em>Manage App Permissions</em>) and delete all locally stored credentials by removing <code>tiktok_tokens.json</code> from your local application folder.</p>
+
+  <hr />
+
+  <h1>Política de Privacidad — Clipero Studio (ES)</h1>
+  <div class="meta">Fecha de entrada en vigor: 6 de diciembre de 2026</div>
+  <p>Clipero Studio es una herramienta de escritorio local para creadores y editores que permite organizar, editar y publicar videos en sus propias cuentas autorizadas de TikTok mediante la API oficial de TikTok.</p>
+  <ul>
+    <li><strong>Almacenamiento 100 % local:</strong> Todos los tokens OAuth, videos y metadatos se guardan únicamente en el equipo del usuario. No recopilamos ni vendemos datos en servidores externos.</li>
+    <li><strong>Uso exclusivo:</strong> Los permisos <code>user.info.basic</code>, <code>video.upload</code> y <code>video.publish</code> se usan únicamente para mostrar la cuenta conectada, consultar límites de publicación y subir los videos aprobados explícitamente por el usuario.</li>
+    <li><strong>Revocación:</strong> El usuario puede revocar el acceso en cualquier momento desde la configuración de aplicaciones conectadas de TikTok o borrando el archivo local <code>tiktok_tokens.json</code>.</li>
+  </ul>
+</body>
+</html>
